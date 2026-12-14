@@ -2,9 +2,9 @@
 
 I'm **SKIBOB** – I build small web projects, games and tools. More at **[skibob.cc](https://skibob.cc)**.
 
-## ▶ What is SKIBOB.cc? (30 s)
+## ▶ What is SKIBOB.cc? (33 s)
 
-[![SKIBOB.cc in 30 seconds](skibob-intro.jpg)](https://github.com/skibob-tech/skibob-tech/blob/main/skibob-intro.mp4)
+[![SKIBOB.cc in 33 seconds](skibob-intro.jpg)](https://github.com/skibob-tech/skibob-tech/blob/main/skibob-intro.mp4)
 
 ## 💬 Join the SKIBOB.cc community
 
